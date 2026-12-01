@@ -1,4 +1,4 @@
 interface:
   display_name: "Reefa-style illustration"
-  short_description: "Hand-drawn lime sketches and subtle animated GIFs"
+  short_description: "Hand-drawn sketches and subtle animated GIFs"
   default_prompt: "Use $reefa-style-illustration to draw my concept in the reference style and animate its key action subtly."

@@ -51,7 +51,7 @@ Lime is always the default when no highlight colour is specified. A requested co
 .venv/bin/python scripts/inspect_gif.py scratch/journey.gif --contact-sheet scratch/journey-proof.jpg
 ```
 
-The general helper handles sequential reveals on white paper. The asset-specific Python recipes also preserve the gait, collaboration loop, story reveal, portfolio reveal, thought bubbles and brick wobble developed in the original session. They use relative paths, not a particular user's machine or an agent-specific runtime. Execute them from any working directory with Pillow and NumPy installed. Rendering the articulated gait may take a minute.
+The general helper handles sequential reveals on white paper. The asset-specific Python recipes also preserve the gait, collaboration loop, story reveal, portfolio reveal, thought bubbles and brick wobble included in this package. They use relative paths, not a particular user's machine or an agent-specific runtime. Execute them from any working directory with Pillow and NumPy installed. Rendering the articulated gait may take a minute.
 
 ## Gallery
 
@@ -64,4 +64,4 @@ The general helper handles sequential reveals on white paper. The asset-specific
 | Shared interpretations | ![Thought bubbles](examples/animated/05-shared-interpretations-table.gif) |
 | Human–AI collaboration | ![Collaboration loop](examples/animated/06-human-ai-shared-draft.gif) |
 
-The strongest approved animation pattern is the unfinished-journey build at the top. Other examples are iterations, useful for showing different techniques. Every original still is in `examples/stills/`; exact generation prompts are in `examples/generation-prompts.json`.
+The unfinished-journey build demonstrates sequential reveals. The other examples demonstrate different motion techniques. Source illustrations are in `examples/stills/`; example generation prompts are in `examples/generation-prompts.json`.

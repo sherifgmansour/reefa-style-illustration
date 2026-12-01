@@ -1,0 +1,1 @@
+For illustration or animation tasks, read SKILL.md and its relevant linked references. Keep source PNGs immutable. Preserve the portable paths and provider-neutral tool guidance. Validate changed renderers with a representative recipe and inspect output frames. Do not commit secrets, original private documents, or scratch output.

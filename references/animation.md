@@ -1,6 +1,6 @@
 # Subtle motion that explains the idea
 
-Animate the causal relationship, not every object. Keep the framing, typography, white background and most ink still. Typical outputs are 960×640, 20 fps and 4–6 seconds; adapt to the message and requested format. Hold the completed idea for 1–2 seconds. A deliberate clear-and-replay is appropriate for a build; a gait or wobble needs a continuous loop.
+Animate the causal relationship, not every object. Preserve the chosen highlight colour throughout the loop; use lime only when no colour was specified. The bundled examples use lime, but their palette is not mandatory for new artwork. Keep the framing, typography, white background and most ink still. Typical outputs are 960×640, 20 fps and 4–6 seconds; adapt to the message and requested format. Hold the completed idea for 1–2 seconds. A deliberate clear-and-replay is appropriate for a build; a gait or wobble needs a continuous loop.
 
 ## Proven sequences
 

@@ -1,0 +1,117 @@
+{
+  "source": "../stills/02-shipped-unfinished-journey.png",
+  "size": [
+    960,
+    640
+  ],
+  "fps": 20,
+  "duration": 5,
+  "reset_at": 4.65,
+  "remove": [
+    [
+      931,
+      596,
+      959,
+      614
+    ]
+  ],
+  "protected": [
+    [
+      30,
+      190,
+      795,
+      850
+    ],
+    [
+      970,
+      505,
+      1180,
+      585
+    ],
+    [
+      1315,
+      175,
+      1510,
+      418
+    ]
+  ],
+  "events": [
+    {
+      "box": [
+        803,
+        608,
+        827,
+        633
+      ],
+      "start": 0.4,
+      "draw_seconds": 0.15,
+      "mode": "left-to-right"
+    },
+    {
+      "box": [
+        832,
+        584,
+        873,
+        607
+      ],
+      "start": 0.7,
+      "draw_seconds": 0.15,
+      "mode": "left-to-right"
+    },
+    {
+      "box": [
+        883,
+        583,
+        922,
+        604
+      ],
+      "start": 1,
+      "draw_seconds": 0.15,
+      "mode": "left-to-right"
+    },
+    {
+      "box": [
+        1000,
+        427,
+        1093,
+        486
+      ],
+      "start": 1.45,
+      "draw_seconds": 0,
+      "mode": "appear"
+    },
+    {
+      "box": [
+        1185,
+        468,
+        1215,
+        501
+      ],
+      "start": 1.9,
+      "draw_seconds": 0.15,
+      "mode": "left-to-right"
+    },
+    {
+      "box": [
+        1220,
+        438,
+        1264,
+        465
+      ],
+      "start": 2.2,
+      "draw_seconds": 0.15,
+      "mode": "left-to-right"
+    },
+    {
+      "box": [
+        1275,
+        420,
+        1313,
+        447
+      ],
+      "start": 2.5,
+      "draw_seconds": 0.15,
+      "mode": "left-to-right"
+    }
+  ]
+}

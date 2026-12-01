@@ -1,6 +1,6 @@
 # Reefa-style illustration
 
-Turn an idea into a loose black-marker illustration with pale-lime highlights, then animate its key action subtly. This is one portable `SKILL.md` package for Codex, Claude Code, and other agents that support skills or can read Markdown instructions.
+Turn an idea into a loose black-marker illustration with lime highlights by default, or another highlight colour you choose, then animate its key action subtly. This is one portable `SKILL.md` package for Codex, Claude Code, and other agents that support skills or can read Markdown instructions.
 
 ![Sequential journey build](examples/animated/02-shipped-unfinished-journey.gif)
 
@@ -36,10 +36,13 @@ Useful requests:
 
 - “First brainstorm two metaphors for this idea; don't draw yet.”
 - “Draw the preferred concept in Reefa style, no text.”
+- “Use soft blue highlights instead of lime.”
 - “Animate the three dashes, then the plank ticks, then the final dashes. Hold two seconds and repeat.”
 - “Keep the image and labels fixed; only animate the arm pointing.”
 
 Image generation depends on the host's available image tool. The skill provides a portable prompt and retained reference, not an API subscription or an image model. A Claude environment without an image generator can plan the illustration and animate supplied artwork, but needs a connected image-generation tool to draw a new raster illustration. No credentials are included.
+
+Lime is always the default when no highlight colour is specified. A requested colour replaces lime while keeping the same translucent, uneven highlighter treatment.
 
 ## Reproduce the approved reveal
 
@@ -62,9 +65,3 @@ The general helper handles sequential reveals on white paper. The asset-specific
 | Human–AI collaboration | ![Collaboration loop](examples/animated/06-human-ai-shared-draft.gif) |
 
 The strongest approved animation pattern is the unfinished-journey build at the top. Other examples are iterations, useful for showing different techniques. Every original still is in `examples/stills/`; exact generation prompts are in `examples/generation-prompts.json`.
-
-## Reference and rights
-
-The visual reference was supplied by the user from *The art of working with stakeholders.key*. This repository retains one reference image, newly generated illustrations, prompts, and animation code. It does not include the full Keynote, private Confluence pages, transcripts, or credentials. No open-source license is asserted for the reference artwork or repository; keep the repository private unless the owner chooses otherwise and has the appropriate rights.
-
-Portability reference: [Anthropic Agent Skills documentation](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview).

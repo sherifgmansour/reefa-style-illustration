@@ -1,6 +1,6 @@
 ---
 name: reefa-style-illustration
-description: Create hand-drawn concept illustrations in Reefa's black-marker and pale-lime visual style, then optionally animate the original artwork with subtle looping motion or staged reveals. Use for visual metaphors, workshop sketches, presentation illustrations, and animated GIFs in this style.
+description: Create hand-drawn concept illustrations in Reefa's black-marker visual style with lime highlights by default or a user-selected highlight colour, then optionally animate the original artwork with subtle looping motion or staged reveals. Use for visual metaphors, workshop sketches, presentation illustrations, and animated GIFs in this style.
 ---
 
 # Reefa-style illustration
@@ -17,7 +17,9 @@ Favor one dominant scene with generous white space. Make the meaning understanda
 
 Read [references/visual-style.md](references/visual-style.md) and inspect [assets/style-reference.png](assets/style-reference.png). Supply that image to an available image generator as a **style reference**, not a composition to copy. Describe the new subject, counts, arrangement, and focal action explicitly. Use the prompt recipe in the reference. Inspect the generated result before calling it finished.
 
-The essentials: loose black felt-tip contours, varied pressure and small gaps; simple oval-headed people; uneven pale-lime highlighter; white canvas; few shapes. Avoid polished vector geometry, shading, shadows, extra colors, decorative clutter, or unrequested text.
+The essentials: loose black felt-tip contours, varied pressure and small gaps; simple oval-headed people; uneven translucent highlighter; white canvas; few shapes. Avoid polished vector geometry, shading, shadows, extra colors, decorative clutter, or unrequested text.
+
+Use the user's requested highlight colour when specified. If no colour is specified, always default to pale lime (approximately #D4F5AA); do not ask the user to choose. Their chosen colour replaces lime, including the reference image's lime accents, while preserving the same uneven translucent treatment, black ink, and white canvas. Carry that colour consistently into animation.
 
 Use the user's requested aspect ratio; otherwise landscape 3:2 is a useful illustration default. Retain the original PNG and generation prompt. If the available agent cannot generate images, prepare the exact prompt and reference for a connected image tool and state the missing capability. Do not present a stock image or crude programmatic drawing as a generated style match.
 

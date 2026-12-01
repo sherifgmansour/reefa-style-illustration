@@ -4,7 +4,7 @@ Animate the causal relationship, not every object. Preserve the chosen highlight
 
 ## Proven sequences
 
-- **Unfinished journey:** three dashes appear left to right; three emphasis ticks appear together over the plank; the final three dashes appear toward the flag; hold two seconds; clear only those marks; repeat. This is the user's explicitly approved exemplar. The source had an extra short dash before the plank, which the recipe removes to meet the requested count.
+- **Unfinished journey:** three dashes appear left to right; three emphasis ticks appear together over the plank; the final three dashes appear toward the flag; hold two seconds; clear only those marks; repeat. This example demonstrates a three-stage reveal. The source had an extra short dash before the plank, which the recipe removes to meet the requested count.
 - **Human–AI collaboration:** person draws a circle; upper arrow traces to the agent; agent raises its pointing arm; lower arrow traces back to the person; hold, then reset. The pen must move with the circle drawing; simply revealing arrows misses two actions.
 - **1× versus 3×:** walker and runner have different cadence, with the runner three times as fast. Keep both video frames and speed highlights fixed. No captions beneath the frames unless requested.
 - **Product gap:** rotate the entire unstable upper stack gently about its contact point while the stable base stays still.
@@ -14,7 +14,7 @@ Animate the causal relationship, not every object. Preserve the chosen highlight
 
 1. Inspect the original at full size. Record source dimensions and use source coordinates consistently.
 2. Mark a complete silhouette for every moving element, including thin extremities, antialiasing and highlighter spill. Include blank space around it, but exclude neighboring objects.
-3. Erase only the selected original artwork. Broad clearing rectangles erased part of the 3× highlight in this project. A narrow limb mask cut off a leg and a front arm. Both failures were visible in intermediate frames even when the endpoint looked plausible.
+3. Erase only the selected original artwork. Broad clearing rectangles erased part of the 3× highlight in an early iteration. A narrow limb mask cut off a leg and a front arm. Both failures were visible in intermediate frames even when the endpoint looked plausible.
 4. Export a proof of each isolated layer before animation. For limb motion, keep the attachment point anchored and move the pen/hand with the arm. Check how layers overlap at the joint.
 5. Declare protected regions such as speed labels, controls, and fixed frames. Compare them across the full frame sequence where possible. Transform transparent layers rather than white rectangular crops.
 6. Use one palette for the whole GIF, rather than quantizing each frame independently. GIF writers may merge identical frames; verify total duration, not an assumed frame count. Keep the final hold even if it becomes one long-duration frame.

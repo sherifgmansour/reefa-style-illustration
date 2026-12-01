@@ -1,6 +1,6 @@
 # Visual language
 
-Reference: the user's own presentation, *The art of working with stakeholders.key*. Use the retained image for the visual language; compose a new scene for the user's idea.
+Use `assets/style-reference.png` as a generic visual reference for the drawing language. Compose a new scene for the requested idea.
 
 - White paper (#FFFFFF), near-black ink (approximately #151715), and one highlight colour. If the user names a colour or supplies a hex value, use it instead of lime. If nothing is specified, always use pale lime (approximately #D4F5AA). The requested colour overrides the lime in the reference image. Allow natural variation in the wash rather than forcing a flat swatch.
 - Confident but imperfect felt-tip strokes: changing thickness, tapered ends, slight overshoots, occasional gaps. No mechanically rounded vector strokes.
@@ -15,7 +15,7 @@ Reference: the user's own presentation, *The art of working with stakeholders.ke
 
 When motion is planned, add: "Keep [MOVING ELEMENTS] visually separable from [FIXED ELEMENTS], with room for [MOTION] and no overlapping labels." If an image tool supports transparent layers, request them explicitly when useful; otherwise a white background is appropriate. Keep existing alpha when editing transparent art. GIF has only binary transparency, so white-background export generally preserves these antialiased strokes better.
 
-## Useful metaphors from this project
+## Example visual metaphors
 
 | Meaning | Illustration |
 | --- | --- |
